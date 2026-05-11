@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML / local data (large or machine-specific)
+*.h5
+*.keras
+*.ckpt
+*.pb
+flower_classifier.*
+tensorflow_datasets/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
